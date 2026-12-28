@@ -1,0 +1,1 @@
+this is a Talking Tom style game, except it removes the talking aspect and gives it a text to speech model and it gives you a bunch of shit to be able to do in the game so just have fun with it and don’t poke them in the teeth
